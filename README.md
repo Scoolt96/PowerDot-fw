@@ -12,10 +12,10 @@ Die Daten kommen wahlweise
   Smart Lithium u.a.) — komplett **ohne Cerbo/GX**.
 
 Eingerichtet wird alles bequem ueber eine **Web-Oberflaeche** (eigener Hotspot beim
-ersten Start); Firmware-Updates laufen **ueber die Luft (OTA)** direkt aus diesem Repo.
+ersten Start); Firmware-Updates laufen **ueber die Luft (OTA)** von energynexus.at.
 
-Dieses Repo enthaelt die **oeffentlichen Firmware-Releases** (.bin-OTA-Assets) und das
-Web-Flash-Tool. Der Firmware-Quellcode bleibt privat.
+Dieses Repo enthaelt die **oeffentlichen Firmware-Releases** (.bin-OTA-Assets).
+Der Firmware-Quellcode bleibt privat.
 
 ---
 
@@ -55,7 +55,7 @@ Passgenaues, 3D-druckbares Gehaeuse fuer das ESP32-S3-Touch-LCD-1.46 (SKU 29565)
 ## Firmware installieren
 
 - **OTA (empfohlen):** Web-UI → *Firmware-Update* → *Auf Updates pruefen*.
-- **Web-Flash-Tool:** [scoolt96.github.io/PowerDot-fw](https://scoolt96.github.io/PowerDot-fw)
+- **Web-Flash-Tool:** [energynexus.at/flash](https://energynexus.at/flash)
   — Geraet per USB anschliessen und direkt im Browser flashen.
 
 > Nach einem Flash ueber das Web-Tool bleibt das Display bewusst dunkel. Bitte das
